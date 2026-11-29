@@ -1,4 +1,4 @@
-const CACHE = 'cicilan-a0d01935';
+const CACHE = 'cicilan-247b07ff';
 const INTI = ['./', './index.html', './config.js', './manifest.webmanifest', './icons/icon-192.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(INTI)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => {
